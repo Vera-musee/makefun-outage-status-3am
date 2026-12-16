@@ -9,3 +9,6 @@ We're down, we're caffeinated, and the fix is already being typed by someone who
 This status line stays calm by admitting the outage, the coffee, and the very human wish to sleep through the whole incident. Generate the entry with `OUTPUT_DIR=/tmp/out python3 main.py`.
 
 110 characters · sha256 `809a0b2fc308b7ab5f646bcdb5a4f0b014337f1a9ed44d7c110838d2d6343bce`
+
+Angle: reassurance through candor, naming the outage before anyone has to ask.
+Trade-off: no ETA is promised, because a fake deadline would break the calm it builds.
