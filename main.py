@@ -2,6 +2,9 @@
 """outage-status-3am — one-line entry."""
 import os
 from pathlib import Path
+# A calm status page usually hides the humans; this one lets them leak through.
+# The triple beat moves from incident to coffee to confession without panic.
+# Admitting the fixer wants bed too is the honesty readers actually trust at 3 a.m.
 LINE = "We're down, we're caffeinated, and the fix is already being typed by someone who also wants to go back to bed."
 # Gate: exactly one non-empty line, within the limit, no stray padding.
 assert 0 < len(LINE) <= 140 and "\n" not in LINE
